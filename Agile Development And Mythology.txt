@@ -1,0 +1,7 @@
+Agile Development And Mythology
+
+Emphatize-) Understand the problem customers are facing and create a particular performance. 
+Define-) In this phase we have to define user centric problem statement
+Ideate-) In this phase we have to collect as many ideas as we can and then we have to find which idea is best aligned with the problem statement.
+Prototype-) We build a prototype of the project to showcase it.
+Test-) we test the prototype by collecting customers feedback and work on it to make it more efficient. 
